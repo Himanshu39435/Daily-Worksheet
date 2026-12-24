@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Employee Daily Worksheet</title>
+<meta name="claude:search" content="Narang Textile employee daily worksheet. Fill in tasks, priority, times, status, a daily summary and manager review, then download it as PDF or CSV.">
+<style>
+:root{--n:#06234a;box-sizing:border-box;color-scheme:light;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:#dde3ec;color:#08152e;font:14px/1.4 system-ui,sans-serif}
+main{max-width:1200px;margin:auto;background:#fff;padding:16px}
+.head,.info,.foot,.bar{display:flex;flex-wrap:wrap;gap:16px;align-items:center;justify-content:space-between}
+.brand{display:flex;gap:10px;align-items:center}.brand img{width:64px}.brand b{font-size:24px;color:var(--n);display:block}
+.title{background:var(--n);color:#fff;border-radius:16px;padding:10px 28px;text-align:center}.title h1{margin:0;font-size:24px}
+.tag{font:italic 700 20px system-ui;text-align:center;color:var(--n);border-bottom:3px solid #1673c8}
+.info{background:#d6e8ff;border-radius:8px;padding:12px;margin:14px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr))}
+.info label{display:flex;gap:8px;align-items:center;font-weight:700;margin:4px 0}.info input:not([type=radio]){flex:1}
+input,select{font:inherit;color:inherit;min-width:0;border:0;border-bottom:1px solid #08152e;background:transparent;padding:4px}
+.scroll{overflow-x:auto}
+table{width:100%;min-width:900px;border-collapse:collapse;table-layout:fixed}
+th{background:var(--n);color:#fff;border:1px solid #fff;padding:8px 4px}
+td{border:1px solid var(--n);padding:2px;text-align:center}
+td input,td select{width:100%;border:0}
+.boxes{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px;margin:16px 0}
+.box{border:2px solid var(--n)}.box h2{margin:0;background:var(--n);color:#fff;font-size:18px;text-align:center;padding:6px}
+.box div{padding:10px 14px}.box p{margin:8px 0}.box input[type=text]{width:100%}
+.foot{background:var(--n);color:#fff;justify-content:center;padding:12px;font:italic 700 17px system-ui}
+.bar{justify-content:center;margin-top:14px}
+button{font:inherit;font-weight:700;background:var(--n);color:#fff;border:0;border-radius:6px;padding:10px 18px;cursor:pointer}
+:focus-visible{outline:3px solid #1673c8}
+</style>
+</head>
+<body>
+<main>
+<div class="head">
+<div class="brand"><img id="logo" src="data:image/png;base64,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" alt="Narang Textile logo"><div><b>NARANG TEXTILE</b>Manufactured wholesale wear<br>for growing brands</div></div>
+<div class="title"><h1>Employee Daily Worksheet</h1>Plan • Work • Track • Grow</div>
+<div class="tag">Together for<br>a Productive Tomorrow</div>
+</div>
+<div class="info">
+<div><label>Employee Name: <input id="name" maxlength="35"></label><label>Department: <input id="dept" maxlength="35"></label></div>
+<div><label>Designation: <input id="desig" maxlength="35"></label><label>Employee ID: <input id="empid" maxlength="35"></label></div>
+<div><label>Date: <input id="date" type="date"></label><label>Shift: <span id="shift"></span></label></div>
+</div>
+<div class="scroll"><table>
+<colgroup><col style="width:5%"><col style="width:19%"><col style="width:23%"><col style="width:11%"><col style="width:10%"><col style="width:10%"><col style="width:6%"><col style="width:16%"></colgroup>
+<thead><tr><th>S.No.</th><th>Task / Activity</th><th>Description / Details</th><th>Priority</th><th>Start Time</th><th>End Time</th><th>Status (✓)</th><th>Remarks</th></tr></thead>
+<tbody id="rows"></tbody></table></div>
+<div class="boxes">
+<section class="box"><h2>Daily Summary</h2><div id="sum"></div></section>
+<section class="box"><h2>Manager’s Review</h2><div><p><label>Comments:<input type="text" id="comments" maxlength="110"></label></p><p>Review Status: <span id="review"></span></p></div></section>
+<section class="box"><h2>Signatures</h2><div><p>Employee Signature: ______________</p><p>Manager Signature: ______________</p></div></section>
+</div>
+<div class="foot">Hard Work Today, Success Tomorrow</div>
+<div class="bar"><button id="add">Add row</button><button id="pdf">Download PDF</button><button id="csv">Download CSV</button></div>
+<p id="msg" role="status" style="text-align:center">Entries save automatically in this browser.</p>
+</main>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js"></script>
+<script>
+const $=id=>document.getElementById(id);
+const get=k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}};
+const put=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){$('msg').textContent='Could not save here. Download the PDF to keep your work.'}};
+const SHIFTS=['Morning','General','Night'],REVIEWS=['Excellent','Good','Needs Improvement'],WHO=['name','dept','desig','empid'];
+const KEYS=['task','desc','priority','start','end','status','note'];
+const blank=()=>({task:'',desc:'',priority:'',start:'',end:'',status:'',note:''});
+let d,day;
+const save=()=>{put('ws2:'+day,d);summary()};
+function counts(){const t=d.rows.filter(r=>r.task.trim()),c=t.filter(r=>r.status==='Done').length;return[['Total Tasks',t.length],['Completed',c],['Pending',t.length-c],['Achievement',(t.length?Math.round(c*100/t.length):0)+' %']]}
+function summary(){$('sum').replaceChildren(...counts().map(([k,v])=>{const p=document.createElement('p');p.textContent=k+': '+v;return p}))}
+function radios(key,list){$(key).replaceChildren(...list.map(o=>{const l=document.createElement('span'),i=document.createElement('input');i.type='radio';i.name=key;i.checked=d[key]===o;i.onchange=()=>{d[key]=o;save()};i.setAttribute('aria-label',o);l.append(i,' '+o+' ');return l}))}
+function draw(){
+  $('rows').replaceChildren(...d.rows.map((r,n)=>{
+    const tr=document.createElement('tr');tr.insertCell().textContent=n+1;
+    KEYS.forEach(k=>{
+      const el=document.createElement(k==='priority'?'select':'input');
+      el.setAttribute('aria-label',k+' row '+(n+1));
+      if(k==='priority')['','High','Med','Low'].forEach(o=>el.add(new Option(o)));
+      else if(k==='status'){el.type='checkbox';el.checked=r[k]==='Done'}
+      else{el.type=k==='start'||k==='end'?'time':'text';el.maxLength=k==='desc'?110:60}
+      if(k!=='status')el.value=r[k];
+      el.oninput=()=>{r[k]=k==='status'?(el.checked?'Done':''):el.value;save()};
+      tr.insertCell().append(el);
+    });
+    return tr;
+  }));
+  radios('shift',SHIFTS);radios('review',REVIEWS);$('comments').value=d.comments;summary();
+}
+function load(){
+  day=$('date').value;
+  d=get('ws2:'+day);
+  if(!d){const old=get('ws:'+day);d={rows:(Array.isArray(old)?old:[]).map(r=>({...blank(),...r})),shift:'',review:'',comments:''}}
+  while(d.rows.length<8)d.rows.push(blank());
+  draw();
+}
+const who=get('ws:who')||{};
+WHO.forEach(k=>{$(k).value=who[k]||'';$(k).oninput=()=>put('ws:who',Object.fromEntries(WHO.map(i=>[i,$(i).value])))});
+const now=new Date();
+$('date').value=new Date(now-now.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$('date').onchange=()=>{if($('date').value)load()};
+$('comments').oninput=e=>{d.comments=e.target.value;save()};
+$('add').onclick=()=>{d.rows.push(blank());save();draw()};
+
+// The PDF is drawn on a 1536x1024 canvas that follows the company's printed format
+function page(first){
+  const c=document.createElement('canvas');c.width=1536;c.height=1024;const g=c.getContext('2d');
+  const N='#06234a',ink='#08152e';
+  const box=(x,y,w,h,col)=>{g.fillStyle=col;g.fillRect(x,y,w,h)};
+  const line=(x,y,w,h=2)=>box(x,y,w,h,ink);
+  const frame=(x,y,w,h)=>{g.strokeStyle=N;g.lineWidth=2;g.strokeRect(x,y,w,h)};
+  const text=(t,x,y,s=20,col=ink,al='left',w,st='bold ')=>{g.font=st+s+'px system-ui,sans-serif';g.fillStyle=col;g.textAlign=al;g.fillText(t,x,y,w)};
+  const tick=(x,y,on,label)=>{frame(x,y-16,18,18);if(on)text('✓',x+1,y,20);text(label,x+28,y,19)};
+  box(0,0,1536,1024,'#fff');
+  g.drawImage($('logo'),34,28,83,88);
+  text('NARANG TEXTILE',134,58,31,N,'left',236);line(134,66,236,4);
+  text('Manufactured wholesale wear',134,88,17,ink,'left',236);text('for growing brands',134,110,17);
+  box(409,22,2,104,N);box(1127,22,2,104,N);
+  box(447,19,645,109,N);
+  text('Employee Daily Worksheet',769,70,40,'#fff','center',600);
+  text('Plan  •  Work  •  Track  •  Grow',769,109,23,'#fff','center');
+  text('Together for',1334,56,29,N,'center',360,'italic bold ');text('a Productive Tomorrow',1334,92,29,N,'center',360,'italic bold ');box(1280,112,200,4,'#1673c8');
+  box(22,149,1492,103,'#d6e8ff');box(547,165,2,73,N);box(1034,165,2,73,N);
+  [['Employee Name:','name',37,188,234,270],['Department:','dept',37,230,234,270],['Designation:','desig',581,188,737,258],['Employee ID:','empid',581,230,737,258]].forEach(([l,k,x,y,a,w])=>{text(l,x,y,22);line(a,y+3,w);text($(k).value,a+5,y-2,20,ink,'left',w-10,'')});
+  text('Date:',1069,188,22);text(day.split('-').reverse().join(' / '),1148,186,20,ink,'left',180,'');line(1144,191,180);
+  text('Shift:',1069,232,22);SHIFTS.forEach((s,i)=>tick([1148,1271,1392][i],232,d.shift===s,s));
+  const X=[22,106,399,739,926,1076,1231,1334,1513];
+  box(22,272,1492,75,N);
+  ['S.No.','Task / Activity','Description / Details','Priority','Start Time','End Time','Status','Remarks'].forEach((h,i)=>{const m=(X[i]+X[i+1])/2,two=i===3||i===6;text(h,m,two?304:317,21,'#fff','center');if(two)text(i===3?'(High/Med/Low)':'(✓)',m,331,18,'#fff','center')});
+  const cell=(v,i,y)=>{
+    const w=X[i+1]-X[i]-12;let s=19,L;
+    do{g.font=--s+'px system-ui,sans-serif';L=[''];for(const ch of String(v)){const n=L.length-1;if(g.measureText(L[n]+ch).width>w&&L[n])L.push(ch);else L[n]+=ch}}while(L.length*(s+2)>42&&s>9);
+    L.forEach((t,j)=>text(t,(X[i]+X[i+1])/2,y+22-(L.length-1)*(s+2)/2+s/3+j*(s+2),s,ink,'center',w,''));
+  };
+  for(let n=0;n<8;n++){
+    const y=347+n*45,r=d.rows[first+n]||blank();
+    X.slice(0,8).forEach((x,i)=>frame(x,y,X[i+1]-x,45));
+    text(first+n+1,64,y+30,21,ink,'center');
+    KEYS.forEach((k,i)=>cell(k==='status'?(r[k]?'✓':''):r[k],i+1,y));
+  }
+  [[22,436,'Daily Summary'],[474,612,'Manager’s Review'],[1103,410,'Signatures']].forEach(([x,w,t])=>{frame(x,730,w,192);box(x,730,w,42,N);text(t,x+w/2,760,26,'#fff','center')});
+  counts().forEach(([k,v],i)=>{const y=803+i*33.5;text(k+':',44,y,20);line(199,y+4,121);text(v,259,y,20,ink,'center')});
+  text('Comments:',491,808,20);line(600,812,463);line(492,850,571);
+  g.font='18px system-ui,sans-serif';let a=d.comments,cut=a.length;while(cut&&g.measureText(a.slice(0,cut)).width>455)cut--;
+  text(a.slice(0,cut),604,806,18,ink,'left',455,'');text(a.slice(cut),496,844,18,ink,'left',560,'');
+  text('Review Status:',491,893,19);REVIEWS.forEach((s,i)=>tick([638,764,862][i],893,d.review===s,s));
+  text('Employee Signature:',1121,823,19);line(1317,827,175);text('Manager Signature:',1121,885,19);line(1315,889,177);
+  box(0,958,1536,66,N);box(30,990,500,2,'#fff');box(1004,990,432,2,'#fff');
+  text('Hard Work Today, Success Tomorrow',769,999,25,'#fff','center',440,'italic bold ');
+  return c;
+}
+let dl=null;
+if(window.claude)claude.use('downloads').then(x=>{dl=x;if(!x)$('csv').hidden=$('pdf').hidden=true});
+async function give(filename,data){
+  if(window.claude){if(dl)try{await dl.save({filename,data})}catch(e){$('msg').textContent='File was not saved. Try again.'}return}
+  const a=document.createElement('a');a.href=URL.createObjectURL(data);a.download=filename;a.click();
+}
+$('pdf').onclick=()=>{
+  if(!window.jspdf){$('msg').textContent='PDF tool did not load. Check your internet and reload.';return}
+  const doc=new window.jspdf.jsPDF({orientation:'landscape',unit:'mm',format:'a4'});
+  let last=d.rows.length;while(last>8&&KEYS.every(k=>!d.rows[last-1][k]))last--;
+  for(let i=0;i<last;i+=8){if(i)doc.addPage();doc.addImage(page(i).toDataURL('image/jpeg',0.93),'JPEG',0,6,297,198)}
+  give('worksheet-'+day+'.pdf',doc.output('blob'));
+};
+const q=v=>{v=String(v);if(/^[=+\-@]/.test(v))v="'"+v;return '"'+v.replace(/"/g,'""')+'"'};
+$('csv').onclick=()=>{
+  const rows=[['Name','Department','Designation','Employee ID','Date','Shift','Task','Description','Priority','Start','End','Status','Remarks'],
+    ...d.rows.filter(r=>r.task.trim()).map(r=>[...WHO.map(k=>$(k).value),day,d.shift,...KEYS.map(k=>r[k])])];
+  give('worksheet-'+day+'.csv',new Blob(['\ufeff'+rows.map(a=>a.map(q).join(',')).join('\r\n')],{type:'text/csv'}));
+};
+load();
+</script>
+</body>
+</html>
